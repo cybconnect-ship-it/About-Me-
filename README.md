@@ -1,26 +1,74 @@
-# 💫 About Me:
-Cybersecurity learner with a background in Cyber Forensics, focused on hands-on learning and real-world problem solving. I enjoy exploring systems, understanding attacker techniques, and improving security through practice. Always curious, always learning.
+<!-- ======================= -->
+<!--   CYBERSECURITY README  -->
+<!-- ======================= -->
 
-
-## 🌐 Socials:
-[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/https://www.instagram.com/akash_.costa?igsh=MWswN2R4ZmhnbWIzeQ==) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/https://www.linkedin.com/in/akash-kumar-a-s-94bba0265/) 
-
-# 💻 Tech Stack:
-![Notion](https://img.shields.io/badge/Notion-%23000000.svg?style=flat&logo=notion&logoColor=white) ![TOR](https://img.shields.io/badge/tor-%237E4798.svg?style=flat&logo=tor-project&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=cybconnect-ship-it&theme=dark&hide_border=false&include_all_commits=true&count_private=true)<br/>
-![](https://nirzak-streak-stats.vercel.app/?user=cybconnect-ship-it&theme=dark&hide_border=false)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=cybconnect-ship-it&theme=dark&hide_border=false&include_all_commits=true&count_private=true&layout=compact)
-
-## 🏆 GitHub Trophies
-![](https://github-profile-trophy.vercel.app/?username=cybconnect-ship-it&theme=radical&no-frame=false&no-bg=false&margin-w=4)
-
-### ✍️ Random Dev Quote
-![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
-
-### 🔝 Top Contributed Repo
-![](https://github-contributor-stats.vercel.app/api?username=cybconnect-ship-it&limit=5&theme=dark&combine_all_yearly_contributions=true)
+<!-- TOP QUOTE -->
+<p align="center">
+  <i>"Cybersecurity is not just a technical challenge, it’s a mindset."</i>
+</p>
 
 ---
-[![](https://visitcount.itsvg.in/api?id=cybconnect-ship-it&icon=0&color=0)](https://visitcount.itsvg.in)
 
+## Hi there <img src="https://raw.githubusercontent.com/ABSphreak/ABSphreak/master/gifs/Hi.gif" width="30px" />
+
+I'm **Akash Kumar A S**, a cybersecurity enthusiast passionate about understanding how systems break — and how to make them stronger.  
+I enjoy hands-on learning, exploring real-world attack scenarios, and continuously improving my defensive and offensive security skills.
+
+---
+
+## 🌐 Connect With Me
+
+<p align="left">
+  <a href="https://www.linkedin.com/in/akash-kumar-a-s-94bba0265/" target="_blank">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
+    
+  </a>
+  <a href="https://instagram.com/akash_.costa" target="_blank">
+    <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white"/>
+  </a>
+  <a href="mailto:kumarasakash04@gmail.com">
+    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
+  </a>
+</p>
+
+---
+
+## 🛠️ Skills & Tools
+
+### 🔐 Cybersecurity
+<p>
+  <img src="https://img.shields.io/badge/Kali_Linux-268BEE?style=for-the-badge&logo=kali-linux&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Nmap-004A7C?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/Burp_Suite-FF6633?style=for-the-badge&logo=burpsuite&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Metasploit-2A2A2A?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/OSINT-000000?style=for-the-badge"/>
+</p>
+
+### 🧰 Tools & Platforms
+<p>
+  <img src="https://img.shields.io/badge/TryHackMe-212C42?style=for-the-badge&logo=tryhackme&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Linux-000000?style=for-the-badge&logo=linux&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Git-Git?style=for-the-badge&logo=git&logoColor=white"/>
+</p>
+
+
+## 📊 GitHub Stats
+
+[![My Awesome Stats](https://awesome-github-stats.azurewebsites.net/user-stats/cybconnect-ship-it?cardType=github&theme=github-dark&fontFamily=&preferLogin=false)](https://git.io/awesome-stats-card)
+
+
+## 🚀 Current Focus
+
+- Hands-on cybersecurity labs & challenges  
+- Red Team & Blue Team fundamentals  
+- OSINT, Reconnaissance, and Malware Analysis  
+- Building real-world security projects  
+
+
+## 📌 Fun Fact
+
+> The best defense starts with thinking like an attacker.
+
+---
+
+⭐ *If you find my work interesting, feel free to explore my repositories and connect with me!*
